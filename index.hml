@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VitalOx - Caffeine-Free Energy Drink</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background-squares">
+        <li></li><li></li><li></li><li></li><li></li>
+        <li></li><li></li><li></li><li></li><li class="gold-star"></li>
+    </div>
+
+    <header class="header">
+        <a href="#" class="logo">RedZen</a>
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#benefits">Benefits</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div id="menu-icon">&#9776;</div>
+    </header>
+
+    <section class="home" id="home">
+        <div class="home-content">
+            <h1>VITALOX</h1>
+            <h2>Clean Energy. No Crash.</h2>
+            <h3>Caffeine-Free Energy Drink</h3>
+            <p>
+                Feel deeply refreshed with our premium, caffeine-free formulation. Engineered for high performance, sharp focus, and everyday hydration without the jittery highs or sudden crashes.
+            </p>
+            <div class="btn-box">
+                <a href="#about" class="btn">Discover More</a>
+            </div>
+        </div>
+        <div class="home-img">
+            <div style="color: var(--main-color); font-size: 2rem; font-weight: 600;">[ Product Can Mockup ]</div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-container">
+            <h2 class="heading">Our <span>Mission</span></h2>
+            <div class="about-content-box">
+                <p>
+                    At VitalOx, we believe that true vitality shouldn't rely on a temporary chemical fix. Our goal is to revolutionize the energy drink market by offering a premium, refreshing option that delivers crisp taste and clean endurance without a drop of caffeine.
+                </p>
+                <div class="about-highlights">
+                    <div class="highlight-item">⚡ 100% Caffeine-Free</div>
+                    <div class="highlight-item">💧 Advanced Hydration</div>
+                    <div class="highlight-item">🍏 Crisp Refreshing Taste</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills-page-section" id="benefits">
+        <div class="skills-page-container">
+            <h2 class="heading">Why Choose <span>RedZen?</span></h2>
+            <div class="skills-card-grid">
+                
+                <div class="skill-display-card">
+                    <h3>Zero Caffeine</h3>
+                    <p>Enjoy sustained mental clarity and natural stamina throughout your day without the nervous jitters.</p>
+                </div>
+
+                <div class="skill-display-card">
+                    <h3>Hydration First</h3>
+                    <p>Packed with key electrolytes to keeping your body perfectly balanced and thoroughly refreshed.</p>
+                </div>
+
+                <div class="skill-display-card">
+                    <h3>Modern Formula</h3>
+                    <p>Crafted alongside nutrition experts using clean, premium ingredients tailored for active lifestyles.</p>
+                </div>
+
+                <div class="skill-display-card">
+                    <h3>Everyday Drink</h3>
+                    <p>Perfect for late-night gaming, high-intensity workouts, or focused study sessions at any hour.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <div class="contact-container">
+            <h2 class="heading">Get In <span>Touch</span></h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <h3 class="contact-title">Contact Us</h3>
+                    <form class="actual-form" onsubmit="event.preventDefault();">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" placeholder="Enter your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="Enter your email">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4" placeholder="How can we help you?"></textarea>
+                        </div>
+                        <button type="submit" class="form-submit-btn">Send Message</button>
+                    </form>
+
+                    <div class="contact-footer-info">
+                        <div class="contact-item">
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@redzen.com</p>
+                            </div>
+                        </div>
+                        <br>
+                        <div class="contact-item">
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+1 234 567 890</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 3rem; background: var(--bg-color); color: rgba(237,237,237,0.4); font-size: 1.4rem; border-top: 0.1rem solid rgba(0, 171, 240, 0.1);">
+        <p>© 2026 redzen. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
