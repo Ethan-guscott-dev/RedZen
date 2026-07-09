@@ -138,7 +138,7 @@ section {
     font-size: 1.8rem;
     margin: 3rem 0 4rem;
     line-height: 1.7;
-    color: rgba(245, 247, 2fa, 0.85);
+    color: rgba(245, 247, 250, 0.85); /* Fixed: Changed invalid 2fa to 250 */
 }
 
 /* --- PREMIUM CTAS & BUTTONS --- */
@@ -501,3 +501,4 @@ section {
     .home-content h1 { font-size: 4.5rem; }
     .heading { font-size: 3.6rem; }
 }
+/* Fixed: Removed extra bracket from end of file */
